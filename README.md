@@ -68,7 +68,7 @@ I thrive in agile environments where I can combine strong algorithmic problem-so
 
 ### 💼 Professional Experience
 
-**Software Engineer** @ Advanced Computer Ranchi *(Feb 2025 – Jul 2025)*
+**Full Stack Developer - Freelance** @ ACR *(Feb 2025 – Jul 2025)*
 - Developed a responsive company web platform using React.js and CSS, improving cross-device accessibility and user engagement.
 - Optimized React rendering and asset loading, achieving a **30% improvement in page load speed**.
 - Collaborated closely with stakeholders to refine UI/UX workflows and deliver a production-ready, business-aligned website.
@@ -97,7 +97,7 @@ I thrive in agile environments where I can combine strong algorithmic problem-so
 
 ### 📚 Education
 
-- **Master of Computer Applications (MCA)** — Vellore Institute of Technology (VIT), Vellore *(2024 – 2026)* | **CGPA: 7.8 / 10.0**
+- **Master of Computer Applications (MCA)** — Vellore Institute of Technology (VIT), Vellore *(2024 – 2026)* | **CGPA: 8.23 / 10.0**
 - **Bachelor of Computer Applications (BCA)** — Techno India, Kolkata *(2021 – 2024)* | **CGPA: 7.9 / 10.0**
 
 ---
